@@ -86,7 +86,6 @@ Key directories:
 `-- code/video/MyCloudMusicAndroidJava/
     |-- app/                         # Main Android application
     |-- macrobenchmark/              # Performance tests for startup, playback, lyrics, and downloads
-    |-- docs/                        # Engineering notes and verification records
     |-- LRecyclerview/               # RecyclerView support module
     |-- glidepalette/                # Palette helper module
     |-- super-j/                     # Shared utility module

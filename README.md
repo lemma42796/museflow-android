@@ -86,7 +86,6 @@ code/video/MyCloudMusicAndroidJava/
 `-- code/video/MyCloudMusicAndroidJava/
     |-- app/                         # Android 主应用
     |-- macrobenchmark/              # 启动、播放、歌词和下载场景的性能用例
-    |-- docs/                        # 工程记录和验证文档
     |-- LRecyclerview/               # RecyclerView 支撑模块
     |-- glidepalette/                # 调色板辅助模块
     |-- super-j/                     # 通用工具模块
