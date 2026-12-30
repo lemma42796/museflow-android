@@ -14,3 +14,9 @@
 /code/video/MyCloudMusicAndroidJava/docs/
 !/README.md
 !/README.en.md
+
+# Local IDE and macOS files
+.DS_Store
+/code/video/MyCloudMusicAndroidJava/.idea/compiler.xml
+/code/video/MyCloudMusicAndroidJava/.idea/gradle.xml
+/code/video/MyCloudMusicAndroidJava/.idea/misc.xml
