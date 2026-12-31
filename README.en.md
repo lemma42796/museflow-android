@@ -174,8 +174,8 @@ Recommended manual verification paths:
 - Add screenshots for home, player, feed/chat, and download management.
 - Add a demo video and more complete device verification notes.
 - Continue performance retesting for playback, lyrics, download refresh, and image handling.
-- Add an open-source license and contribution guidelines.
+- Add contribution guidelines.
 
 ## License
 
-No open-source license file has been added yet. Choose and add a `LICENSE` file before distributing this project as an open-source package.
+Original MuseFlow Android code is licensed under [AGPL-3.0-only](LICENSE). Third-party code and assets retain their respective licenses.
